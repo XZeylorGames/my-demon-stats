@@ -1,0 +1,23 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "xzeylor-games.my-demon-stats",
+    "name": "My Demon Stats",
+    "version": "v1.0.0",
+    "developer": "XZeylor Games",
+    "description": "My Demon Stats displays every demon you have completed, ranked from the hardest to the easiest using GDDL tiers and Integrated Demonlist placements. It highlights your Hardest demon and calculates your Usual Skill from your five hardest completions, giving a clear picture of your usual skill level.",
+    "tags": [
+        "interface",
+        "online"
+    ],
+    "resources": {
+        "files": [
+            "resources/demon-head.png"
+        ]
+    }
+}
